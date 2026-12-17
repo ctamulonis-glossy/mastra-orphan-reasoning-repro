@@ -1,0 +1,11 @@
+{
+  "name": "mastra-orphan-reasoning-repro",
+  "private": true,
+  "type": "module",
+  "scripts": { "repro": "node repro.mjs" },
+  "dependencies": {
+    "@ai-sdk/google-vertex": "5.0.150",
+    "@mastra/core": "1.89.0",
+    "zod": "^3.25.76"
+  }
+}
